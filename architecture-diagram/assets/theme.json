@@ -1,0 +1,26 @@
+{
+  "name": "课程手稿风",
+  "colors": {
+    "ink": "#1e1e1e",
+    "accent": "#002fa7",
+    "muted": "#868e96",
+    "background": "#ffffff"
+  },
+  "fontFamily": 5,
+  "roughness": 1,
+  "sizes": {
+    "title": 44,
+    "layer": 22,
+    "label": 26,
+    "note": 18,
+    "edge": 18,
+    "legend": 18
+  },
+  "kinds": {
+    "client": { "shape": "rectangle", "color": "ink", "stroke": "dashed", "legend": "调用方" },
+    "service": { "shape": "rectangle", "color": "ink", "stroke": "solid", "legend": "我们的模块" },
+    "core": { "shape": "rectangle", "color": "accent", "stroke": "solid", "legend": "这张图的重点" },
+    "store": { "shape": "ellipse", "color": "ink", "stroke": "solid", "legend": "存储" },
+    "external": { "shape": "rectangle", "color": "muted", "stroke": "dashed", "legend": "外部服务" }
+  }
+}
